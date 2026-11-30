@@ -1,0 +1,6 @@
+{
+  "name": "Canopius Complaints Intelligence",
+  "description": "Simulated insurance complaints analytics, Fair Value indicators, root cause investigation, and regulatory reporting platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
